@@ -1,0 +1,32 @@
+body{
+font-family:Arial;
+text-align:center;
+background:#f4f4f4;
+}
+
+form{
+max-width:400px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+padding:10px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.card{
+background:rgb(88, 178, 182);
+margin:15px;
+padding:15px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}

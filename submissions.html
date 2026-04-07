@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Submissions</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Saved Submissions</h2>
+
+<div id="data"></div>
+
+<script>
+
+let submissions = JSON.parse(localStorage.getItem("formData")) || [];
+
+let container = document.getElementById("data");
+
+submissions.forEach((item) => {
+
+container.innerHTML += `
+<div class="card">
+<h3>${item.name}</h3>
+<p>${item.email}</p>
+<p>${item.message}</p>
+</div>
+`;
+
+});
+
+</script>
+
+</body>
+</html>
